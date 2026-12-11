@@ -117,13 +117,12 @@
     },
     {
       "id": 3,
-      "title": "TexLedger",
-      "type": "Accounting and inventory platform",
-      "tech": ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
-      "image": "/projects/texledger.webp",
-      "github": "https://github.com/ajaydarisi/Textile-Inventory-Manager",
-      "link": "https://textile-inventory-app.vercel.app/",
-      "description": "A Tally-like accounting and inventory management system for textile wholesalers. Features journal-based double-entry accounting with strict debit-credit validation, stock tracking via movement events, voucher management (purchase, sales, receipt, payment), and financial reports including trial balance and profit/loss. Uses PostgreSQL functions for accounting logic and Row Level Security for company-level data isolation."
+      "title": "Vihari",
+      "type": "Group trip planning app",
+      "tech": ["React", "TypeScript", "Vite", "Supabase", "PostgreSQL", "Capacitor", "PWA"],
+      "image": "/projects/vihari.webp",
+      "link": "https://vihari.darisi.in",
+      "description": "A group trip planner for small community trips. Organizers build a day-by-day plan, set up stays and rooms, add food menus, and work out what each person owes, with payments recorded by a treasurer. Members join through an invite link, vote in polls, split group expenses, and read the plan even without internet. Ships as an installable web app (PWA) and an Android app built with Capacitor, on a Supabase backend with row-level security and push notifications."
     }
   ]
 }
