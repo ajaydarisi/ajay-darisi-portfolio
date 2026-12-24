@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
-import { DM_Sans, Playfair_Display } from 'next/font/google';
-import { Providers } from '@/components/providers';
+import { DM_Sans } from 'next/font/google';
+import { ThemeProvider } from 'next-themes';
 import portfolioData from '@/data/portfolio.json';
 import './globals.css';
 
@@ -30,33 +30,28 @@ const dmSans = DM_Sans({
   display: 'swap',
 });
 
-const playfairDisplay = Playfair_Display({
-  subsets: ['latin'],
-  variable: '--font-playfair-display',
-  display: 'swap',
-});
-
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f7f4f0' },
-    { media: '(prefers-color-scheme: dark)', color: '#131924' },
+    { media: '(prefers-color-scheme: light)', color: '#f6f2ea' },
+    { media: '(prefers-color-scheme: dark)', color: '#0f2724' },
   ],
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ajay.darisi.in'),
   title: 'Ajay Darisi - Software Engineer',
-  description: 'Professional portfolio of Ajay Darisi, a software engineer building scalable web platforms, admin systems, and payment-enabled products.',
+  description: 'Ajay Darisi is a software engineer in Bengaluru who builds web and mobile products end to end, including Vihari, a group trip app that AI assistants can use.',
+  alternates: { canonical: '/' },
   openGraph: {
     title: 'Ajay Darisi - Software Engineer',
-    description: 'Software engineer building scalable web platforms, admin systems, and payment-enabled products.',
+    description: 'Ajay Darisi is a software engineer in Bengaluru who builds web and mobile products end to end, including Vihari, a group trip app that AI assistants can use.',
     type: 'website',
     images: ['/og-image.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Ajay Darisi - Software Engineer',
-    description: 'Software engineer building scalable web platforms, admin systems, and payment-enabled products.',
+    description: 'Ajay Darisi is a software engineer in Bengaluru who builds web and mobile products end to end, including Vihari, a group trip app that AI assistants can use.',
     images: ['/og-image.jpg'],
   },
   icons: {
@@ -70,15 +65,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${dmSans.variable} ${playfairDisplay.variable}`}>
+    <html lang="en" suppressHydrationWarning className={dmSans.variable}>
       <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
-        <Providers>
+        <ThemeProvider attribute="data-theme" defaultTheme="system" enableSystem disableTransitionOnChange>
           {children}
-        </Providers>
+        </ThemeProvider>
       </body>
     </html>
   );

@@ -29,10 +29,6 @@ const contactSchema = z.object({
   email: z.string().trim()
     .email('Invalid email address')
     .max(254, 'Email must be 254 characters or fewer'),
-  subject: z.string().trim()
-    .min(5, 'Subject must be at least 5 characters')
-    .max(150, 'Subject must be 150 characters or fewer')
-    .refine((value) => !/[\r\n]/.test(value), 'Subject must be a single line'),
   message: z.string().trim()
     .min(10, 'Message must be at least 10 characters')
     .max(5000, 'Message must be 5000 characters or fewer'),
@@ -144,14 +140,12 @@ export async function POST(request: NextRequest) {
 
     const safeName = escapeHtml(data.name);
     const safeEmail = escapeHtml(data.email);
-    const safeSubject = escapeHtml(data.subject);
     const safeMessage = escapeHtml(data.message).replace(/\n/g, '<br />');
     const text = [
       'New Contact Form Submission',
       '',
       `Name: ${data.name}`,
       `Email: ${data.email}`,
-      `Subject: ${data.subject}`,
       '',
       data.message,
     ].join('\n');
@@ -160,13 +154,12 @@ export async function POST(request: NextRequest) {
       from: emailUser,
       to: emailUser,
       replyTo: data.email,
-      subject: `From Portfolio Page: ${data.subject}`,
+      subject: `Portfolio message from ${data.name.replace(/\s+/g, ' ')}`,
       text,
       html: `
         <h2>New Contact Form Submission</h2>
         <p><strong>Name:</strong> ${safeName}</p>
         <p><strong>Email:</strong> ${safeEmail}</p>
-        <p><strong>Subject:</strong> ${safeSubject}</p>
         <hr />
         <p>${safeMessage}</p>
       `,
