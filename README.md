@@ -1,54 +1,27 @@
-# Ajay Darisi — Portfolio
+# Ajay Darisi portfolio
 
-A modern, light, professional portfolio website built with Next.js 15. The interface focuses on clear positioning, selected work, measurable experience, and a refined minimal visual system.
+The source of [ajay.darisi.in](https://ajay.darisi.in). One page, a contact form, and light and dark themes.
 
-## Tech Stack
+## Stack
 
-- **Framework:** Next.js 15 / React 19 / TypeScript
-- **Styling:** Tailwind CSS 4, shadcn/ui, Framer Motion
-- **State:** Zustand
-- **Fonts:** Playfair Display, DM Sans
+- Next.js 15, React 19, TypeScript
+- Plain CSS in `app/globals.css`, with colours for both themes at the top
+- Nodemailer and Zod for the contact form
 
-## Features
-
-- Light modern-minimal interface with professional typography
-- Portrait-led hero with proof points and clear calls to action
-- Case-study style project cards with screenshots, links, and tech stacks
-- Polished experience timeline and grouped technical expertise
-- Scroll-triggered animations via Framer Motion
-- Fully responsive with mobile navigation
-- Data-driven sections — edit JSON files to update content
-- Six sections: Hero, About, Skills, Experience, Projects, Contact
-
-## Getting Started
+## Run it
 
 ```bash
-# Install dependencies
 npm install
-
-# Start dev server
 npm run dev
-
-# Production build
-npm run build && npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+The contact form needs `EMAIL_USER` and `EMAIL_APP_PASSWORD` in `.env.local`. Without them the page works and the form shows an error.
 
-## Project Structure
+Check a change with `npx tsc --noEmit`, `npm run lint` and `npm run build`.
 
-```
-app/                  # Next.js app router (layout, pages, styles)
-components/
-  sections/           # Portfolio sections (Hero, About, Skills, etc.)
-  layout/             # Navbar
-  ui/                 # shadcn/ui components
-data/                 # Content config (portfolio, skills, experience, projects)
-hooks/                # Custom React hooks
-lib/                  # Utilities and Zustand store
-public/               # Static assets and favicons
-```
+## Where things are
 
-## Customization
-
-All portfolio content lives in a single file: `data/portfolio.json`. It contains profile info, section order, skills, experience, and projects.
+- `data/portfolio.json`: all page content
+- `app/page.tsx`: the page
+- `components/`: the theme button and the contact form
+- `public/projects/`: app and site pictures

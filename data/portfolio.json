@@ -4,125 +4,117 @@
     "role": "Software Engineer",
     "location": "Bengaluru, India",
     "email": "ajay@darisi.in",
-    "phone": "+91 8328031546",
-    "objective": "Software engineer with 3+ years of experience building scalable web applications, admin systems, payment workflows, and polished user interfaces.",
     "socials": {
       "github": "https://github.com/ajaydarisi",
       "linkedin": "https://linkedin.com/in/ajaydarisi",
       "twitter": "https://twitter.com/ajaydarisi"
-    },
-    "currentFocus": "Shipping reliable web products for global teams.",
-    "availability": "Available for selected product work"
+    }
   },
-  "about": {
-    "stats": [
-      { "label": "Experience", "value": "3+ Years" },
-      { "label": "Projects", "value": "10+" },
-      { "label": "Users Impacted", "value": "1M+" },
-      { "label": "Countries", "value": "60+" }
-    ]
+  "headline": "I build web and mobile products, end to end.",
+  "intro": "I am Ajay Darisi, a software engineer in Bengaluru. Lately, I build products that AI assistants can use too.",
+  "vihari": {
+    "summary": "Group trips, made simple. The plan, the rooms and the money for a whole group, in one app.",
+    "links": [
+      {
+        "label": "Open the web app",
+        "href": "https://vihari.darisi.in"
+      },
+      {
+        "label": "Get it on Google Play",
+        "href": "https://play.google.com/store/apps/details?id=in.darisi.vihari"
+      }
+    ],
+    "screens": [
+      {
+        "src": "/projects/vihari-today.webp",
+        "alt": "Vihari Today screen: next stop Abbey Falls at 11:30, with a Get directions button"
+      },
+      {
+        "src": "/projects/vihari-plan.webp",
+        "alt": "Vihari Plan screen: the day's stops in order, with tabs for days, stays and food"
+      },
+      {
+        "src": "/projects/vihari-money.webp",
+        "alt": "Vihari Money screen: the amount one member owes, with a Pay with UPI button"
+      }
+    ],
+    "assistant": {
+      "title": "Ask Claude about your trip.",
+      "text": "Vihari has its own MCP server. Claude, ChatGPT and other assistants can read the plan, add an expense or vote in a poll, with only the rights the person has.",
+      "link": {
+        "label": "See how it connects",
+        "href": "https://vihari.darisi.in/assistant"
+      },
+      "example": {
+        "question": "What is next on our trip?",
+        "answer": "Abbey Falls at 11:30."
+      }
+    }
   },
-  "sections": [
-    { "id": "hero", "type": "hero", "config": { "title": "Ajay Darisi", "subtitle": "Software Engineer", "tagline": "Software engineer building scalable web platforms.", "intro": "I design and engineer dependable product experiences across admin systems, payment flows, localization platforms, and Supabase-backed applications." } },
-    { "id": "about", "type": "about", "config": { "title": "About Me" } },
-    { "id": "skills", "type": "skills", "config": { "title": "Technical Expertise" } },
-    { "id": "experience", "type": "experience", "config": { "title": "Experience" } },
-    { "id": "projects", "type": "projects", "config": { "title": "Featured Projects" } },
-    { "id": "contact", "type": "contact", "config": { "title": "Get in Touch" } }
-  ],
-  "skills": [
+  "projects": [
     {
-      "category": "Frontend",
-      "items": ["ReactJS", "NextJS", "Refine", "Tailwind CSS", "Shadcn UI", "Zustand"]
+      "id": "bhagyalakshmi",
+      "title": "Bhagyalakshmi Future Gold",
+      "description": "Jewellery store in English and Telugu, with rentals and Razorpay checkout.",
+      "image": "/projects/bhagyalakshmi.webp",
+      "links": [
+        {
+          "label": "Visit the store",
+          "href": "https://bfg.darisi.in"
+        },
+        {
+          "label": "Read the code",
+          "href": "https://github.com/ajaydarisi/Bhagyalakshmi-Future-Gold"
+        }
+      ]
     },
     {
-      "category": "Backend",
-      "items": ["NestJS", "ExpressJS", "NodeJS", "Supabase", "PostgreSQL"]
-    },
-    {
-      "category": "Languages",
-      "items": ["TypeScript", "JavaScript", "Python", "Java"]
-    },
-    {
-      "category": "Payment Integrations",
-      "items": ["Stripe", "PayPal", "CorvusPay", "GoldenPay", "Tap2Pay"]
-    },
-    {
-      "category": "Auth",
-      "items": ["Keycloak", "Supabase Auth", "Google OAuth"]
-    },
-    {
-      "category": "Gen AI",
-      "items": ["Claude", "Codex", "Cursor", "Github Copilot"]
-    },
-    {
-      "category": "Tools",
-      "items": ["Git", "BitBucket", "Slack", "JIRA", "Docker", "Figma", "Adobe XD"]
-    },
-    {
-      "category": "Soft Skills",
-      "items": ["Leadership", "Adaptability", "Decision-Making", "Team Management", "Critical Thinking"]
+      "id": "skillpilot",
+      "title": "SkillPilot",
+      "description": "Clients post projects, developers send proposals.",
+      "image": "/projects/skillpilot.webp",
+      "links": [
+        {
+          "label": "Open SkillPilot",
+          "href": "https://market.darisi.in"
+        },
+        {
+          "label": "Read the code",
+          "href": "https://github.com/ajaydarisi/market-place"
+        }
+      ]
     }
   ],
   "experience": [
     {
-      "id": 1,
+      "period": "July 2023 to now",
       "role": "Software Engineer",
       "company": "Sumeru Technology Solutions",
-      "location": "Bengaluru, IN",
-      "period": "July 2023 - Present",
-      "description": "Led a 15-member team to build and scale a global back-office app used by 15,000+ teachers and admins across 60+ countries.",
-      "achievements": [
-        "Focused on architecture, feature delivery, and performance optimization using Next.js (Refine), Shadcn UI, Zustand, NestJS, message queues, and microservices.",
-        "Developed configurable course registration pages enabling dynamic content and flow customization, supporting 100,000+ participant registrations.",
-        "Built a reusable payment gateway integration module used by multiple Art of Living projects.",
-        "Built an internal translation management system using Supabase and JS for 60+ countries and 50+ languages, reducing localization turnaround time.",
-        "Built a unified fundraising wrapper that dynamically integrates multiple campaigns using configurable data.",
-        "Collaborated in the rapid development of the Art of Living US website, delivering optimized Next.js components within 48 hours."
-      ]
+      "description": "Led a 15-member team on a back-office app used by 15,000+ teachers and admins in 60+ countries. Built registration for 100,000+ participants, reusable payments and a translation system for 50+ languages."
     },
     {
-      "id": 2,
+      "period": "January to June 2023",
       "role": "Web Developer",
       "company": "Saptarishi Solutions",
-      "location": "Hyderabad, IN",
-      "period": "Jan 2023 - June 2023",
-      "description": "Worked on the front-end of the Art of Living Latin America Backoffice application.",
-      "achievements": [
-        "Translated 600+ Figma screens into production using ReactJS.",
-        "Developed 15+ custom UI components that improved usability and ensured consistent UI/UX for over 5,000 active admin users."
-      ]
+      "description": "Turned 600+ Figma screens into production React."
     }
   ],
-  "projects": [
+  "skills": [
     {
-      "id": 1,
-      "title": "Bhagyalakshmi Future Gold",
-      "type": "Commerce and mobile-ready product",
-      "tech": ["Next.js", "TypeScript", "React", "Supabase", "Razorpay", "Tailwind CSS", "Capacitor"],
-      "image": "/projects/bhagyalakshmi.webp",
-      "github": "https://github.com/ajaydarisi/Bhagyalakshmi-Future-Gold",
-      "link": "https://bfg.darisi.in",
-      "description": "A full-stack bilingual (English & Telugu) jewelry e-commerce platform with product catalog, cart, wishlist, multi-step checkout with Razorpay payments, order tracking, admin dashboard with revenue analytics, and cross-platform mobile support via Capacitor. Features dual store modes (online e-commerce / offline catalog with WhatsApp)."
+      "area": "Front end",
+      "items": "React, Next.js, TypeScript, Tailwind CSS"
     },
     {
-      "id": 2,
-      "title": "DevMarket",
-      "type": "Two-sided marketplace",
-      "tech": ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "shadcn/ui"],
-      "image": "/projects/devmarket.webp",
-      "github": "https://github.com/ajaydarisi/market-place",
-      "link": "https://market-place-for-websites.vercel.app/",
-      "description": "A two-sided marketplace connecting clients with developers for freelance projects. Clients post projects with budgets and categories, developers browse and submit proposals, and both sides communicate through built-in messaging. Features role-based onboarding, real-time notifications, and Supabase-powered authentication."
+      "area": "Back end",
+      "items": "NestJS, Node.js, PostgreSQL, Supabase"
     },
     {
-      "id": 3,
-      "title": "Vihari",
-      "type": "Group trip planning app",
-      "tech": ["React", "TypeScript", "Vite", "Supabase", "PostgreSQL", "Capacitor", "PWA"],
-      "image": "/projects/vihari.webp",
-      "link": "https://vihari.darisi.in",
-      "description": "A group trip planner for small community trips. Organizers build a day-by-day plan, set up stays and rooms, add food menus, and work out what each person owes, with payments recorded by a treasurer. Members join through an invite link, vote in polls, split group expenses, and read the plan even without internet. Ships as an installable web app (PWA) and an Android app built with Capacitor, on a Supabase backend with row-level security and push notifications."
+      "area": "Payments",
+      "items": "Stripe, PayPal, Razorpay"
+    },
+    {
+      "area": "AI",
+      "items": "Claude, MCP servers, OpenRouter"
     }
   ]
 }
